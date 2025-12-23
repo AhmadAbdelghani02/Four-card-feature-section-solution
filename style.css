@@ -1,0 +1,148 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+:root {
+  --red: hsl(0, 78%, 62%);
+  --cyan: hsl(180, 62%, 55%);
+  --orange: hsl(34, 97%, 64%);
+  --blue: hsl(212, 86%, 64%);
+  --grey-500: hsl(234, 12%, 34%);
+  --grey-400: hsl(212, 6%, 44%);
+  --white: hsl(0, 0%, 100%);
+  --font-size: 15px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-boxs;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-size: var(--font-size);
+  text-align: center;
+  height: 100vh;
+  background-color: var(--white);
+  font-family: "Poppins";
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+h1 {
+  color: var(--grey-400);
+  font-weight: 200;
+}
+
+span {
+  display: block;
+  color: var(--grey-500);
+  font-weight: 600;
+}
+
+header > p {
+  width: 35%;
+  margin: auto;
+  margin-top: 0.8rem;
+  margin-bottom: 5rem;
+}
+
+.card > h2 {
+  color: var(--grey-500);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  text-align: left;
+  gap: 0.3rem;
+  padding: 1rem;
+  box-shadow: 0 0.625rem 0.625rem rgb(0, 0, 0, 0.1);
+}
+
+.card > img {
+  align-self: flex-end;
+  margin-top: 1rem;
+}
+
+.supervisor-card {
+  border-top: 0.3rem solid var(--cyan);
+  border-radius: 0.5rem;
+  grid-column-start: 1;
+  grid-column-end: 5;
+  grid-row-start: 2;
+  grid-row-end: 4;
+}
+
+.team-builder-card {
+  border-top: 0.3rem solid var(--red);
+  border-radius: 0.5rem;
+  grid-column-start: 5;
+  grid-column-end: 9;
+  grid-row-start: 1;
+  grid-row-end: 3;
+}
+
+.karma-card {
+  border-top: 0.3rem solid var(--orange);
+  border-radius: 0.5rem;
+  grid-column-start: 5;
+  grid-column-end: 9;
+  grid-row-start: 3;
+  grid-row-end: 5;
+}
+
+.calculator-card {
+  border-top: 0.3rem solid var(--blue);
+  border-radius: 0.5rem;
+  grid-column-start: 9;
+  grid-column-end: 13;
+  grid-row-start: 2;
+  grid-row-end: 4;
+}
+
+.cards-container {
+  width: 70%;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 1rem;
+  margin: auto;
+}
+
+@media (max-width: 1045px) {
+  header > p {
+    width: 50%;
+  }
+  .supervisor-card {
+    grid-column-start: 1;
+    grid-column-end: 13;
+    grid-row-start: 1;
+    grid-row-end: 2;
+  }
+
+  .team-builder-card {
+    grid-column-start: 1;
+    grid-column-end: 13;
+    grid-row-start: 2;
+    grid-row-end: 3;
+  }
+
+  .karma-card {
+    grid-column-start: 1;
+    grid-column-end: 13;
+    grid-row-start: 3;
+    grid-row-end: 4;
+  }
+
+  .calculator-card {
+    grid-column-start: 1;
+    grid-column-end: 13;
+    grid-row-start: 4;
+    grid-row-end: 5;
+  }
+}
